@@ -1406,12 +1406,12 @@ kug1207-367,KUG1207+367,12:09:56.4,+36:26:01.3,182.485,36.43369444,340.9,True,Tr
 ngc4144,NGC4144,12:09:58.6,+46:27:26.7,182.49416667,46.45741667,265.0,True,True,True,Group16,unobserved,,,,0,
 wiseaj120959-8,WISEAJ120959.8,12:09:59.9,+39:11:47.3,182.49958333,39.19647222,1320.9,False,True,True,,unobserved,,,,0,
 ngc4145,NGC4145,12:10:01.5,+39:53:01.8,182.50625,39.88383333,1009.1,True,True,True,Group16,unobserved,,,,0,
-ic3023,IC3023,12:10:01.7,+14:22:00.7,182.50708333,14.36686111,825.9,True,True,True,Group06,unobserved,,,,0,
+ic3023,IC3023,12:10:01.7,+14:22:00.7,182.50708333,14.36686111,825.9,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 wiseaj121009-8,WISEAJ121009.8,12:10:09.9,+14:20:09.5,182.54125,14.33597222,1150.0,False,True,True,,unobserved,,,,0,
 mcg-11-15-032,MCG+11-15-032,12:10:12.6,+64:45:38.7,182.5525,64.76075,1350.0,False,True,True,,unobserved,,,,0,
 galexmscj12101,GALEXMSCJ12101,12:10:16.0,+47:34:26.4,182.56666667,47.574,408.0,True,True,True,Group16,unobserved,,,,0,
 sdssj121021-06,SDSSJ121021.06,12:10:21.1,+39:12:52.2,182.58791667,39.2145,901.0,True,True,True,Group16,unobserved,,,,0,
-ic3025,IC3025,12:10:23.1,+10:11:19.0,182.59625,10.18861111,483.0,True,True,True,Group06,unobserved,,,,0,
+ic3025,IC3025,12:10:23.1,+10:11:19.0,182.59625,10.18861111,483.0,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 sdssj121030-32,SDSSJ121030.32,12:10:30.3,+53:29:09.9,182.62625,53.48608333,961.8,True,True,True,Group16,unobserved,,,,0,
 ngc4150,NGC4150,12:10:33.7,+30:24:05.8,182.64041667,30.40161111,208.1,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_01/17_NGC4150.png,1,"GBT observation, October 19, 2026. Weather was great, wind was low, system temperature ~44K. Manually imported from the observing report PDF supplied by Dom Pesce after the GitHub submission URL exceeded its length limit."
 ic3028,IC3028,12:10:35.7,+11:45:38.9,182.64875,11.76080556,1296.0,False,True,True,,unobserved,,,,0,
@@ -1450,7 +1450,7 @@ kug1210-301b,KUG1210+301B,12:13:23.6,+29:55:18.2,183.34833333,29.92172222,120.0,
 wiseaj121331-9,WISEAJ121331.9,12:13:31.9,+08:53:45.6,183.38291667,8.896,1150.0,False,True,True,,unobserved,,,,0,
 ngc4190,NGC4190,12:13:44.8,+36:38:02.5,183.43666667,36.63402778,228.1,True,True,True,Group06,unobserved,,,,0,
 sdssj121345-08,SDSSJ121345.08,12:13:45.1,-00:16:57.4,183.43791667,-0.28261111,906.8,True,True,True,Group06,unobserved,,,,0,
-ic3052,IC3052,12:13:48.3,+12:41:26.0,183.45125,12.69055556,812.0,True,True,True,Group06,unobserved,,,,0,
+ic3052,IC3052,12:13:48.3,+12:41:26.0,183.45125,12.69055556,812.0,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 sdssj121348-37,SDSSJ121348.37,12:13:48.4,+29:57:31.7,183.45166667,29.95880556,224.8,True,True,True,Group06,observed,undetected,EFF,,1,"Observing report for November 21-22, 2026 Effelsberg observations. Time: 21 Nov 15:25 to 22 Nov 09:50 UT. 71 targets, 5 min on source each (WISEAJ122017.4: 15 min). Setup: band centered on 22250 MHz (-1900 to +1795 km/s, LSR, radio definition); spectra of horn 1 (both polarizations) and horn 2 LCP only (RCP hardware issues). rms 14 to 18 mJy per 1 km/s channel (median 15). Weather: dry and clear all night, cold. Notes: elevation drive failure at 18:45 UT, 15 min lost. For parts of the night the spectrometer did not see the noise diode in one channel; the system temperature of those spectra is taken from horn 1 LCP. All data are trusted. Reobservations: WISEAJ122017.4 (a tentative peak at 764 km/s on 20 Nov): not confirmed in 15 min on source (rms 8 mJy). Detections: none. Submitted via GitHub issue #96 by @chickin."
 wiseaj121357-2,WISEAJ121357.2,12:13:57.3,+57:35:17.5,183.48875,57.58819444,1273.6,False,True,True,,unobserved,,,,0,
 sdssj121400-55,SDSSJ121400.55,12:14:00.6,+51:03:03.1,183.5025,51.05086111,851.4,True,True,True,Group16,unobserved,,,,0,
@@ -1461,14 +1461,14 @@ ugc07239,UGC07239,12:14:08.9,+07:46:34.5,183.53708333,7.77625,1224.1,False,True,
 vcc0107,VCC0107,12:14:09.8,+13:13:59.8,183.54083333,13.23327778,1150.0,False,True,True,,unobserved,,,,0,
 ic3054,IC3054,12:14:14.4,+13:32:34.4,183.56,13.54288889,1305.6,False,True,True,,unobserved,,,,0,
 wiseaj121426-7,WISEAJ121426.7,12:14:26.8,+29:45:51.4,183.61166667,29.76427778,426.4,True,True,True,Group06,observed,undetected,EFF,,1,"Observing report for November 21-22, 2026 Effelsberg observations. Time: 21 Nov 15:25 to 22 Nov 09:50 UT. 71 targets, 5 min on source each (WISEAJ122017.4: 15 min). Setup: band centered on 22250 MHz (-1900 to +1795 km/s, LSR, radio definition); spectra of horn 1 (both polarizations) and horn 2 LCP only (RCP hardware issues). rms 14 to 18 mJy per 1 km/s channel (median 15). Weather: dry and clear all night, cold. Notes: elevation drive failure at 18:45 UT, 15 min lost. For parts of the night the spectrometer did not see the noise diode in one channel; the system temperature of those spectra is taken from horn 1 LCP. All data are trusted. Reobservations: WISEAJ122017.4 (a tentative peak at 764 km/s on 20 Nov): not confirmed in 15 min on source (rms 8 mJy). Detections: none. Submitted via GitHub issue #96 by @chickin."
-ic3056,IC3056,12:14:36.9,+12:48:42.7,183.65375,12.81186111,602.9,True,True,True,Group06,unobserved,,,,0,
+ic3056,IC3056,12:14:36.9,+12:48:42.7,183.65375,12.81186111,602.9,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 wiseaj121439-9,WISEAJ121439.9,12:14:40.0,+46:21:11.9,183.66666667,46.35330556,583.1,True,True,True,Group16,unobserved,,,,0,
 ic3059,IC3059,12:14:55.2,+13:27:39.5,183.73,13.46097222,258.1,True,True,True,Group06,observed,undetected,EFF,,1,"Observing report for November 21-22, 2026 Effelsberg observations. Time: 21 Nov 15:25 to 22 Nov 09:50 UT. 71 targets, 5 min on source each (WISEAJ122017.4: 15 min). Setup: band centered on 22250 MHz (-1900 to +1795 km/s, LSR, radio definition); spectra of horn 1 (both polarizations) and horn 2 LCP only (RCP hardware issues). rms 14 to 18 mJy per 1 km/s channel (median 15). Weather: dry and clear all night, cold. Notes: elevation drive failure at 18:45 UT, 15 min lost. For parts of the night the spectrometer did not see the noise diode in one channel; the system temperature of those spectra is taken from horn 1 LCP. All data are trusted. Reobservations: WISEAJ122017.4 (a tentative peak at 764 km/s on 20 Nov): not confirmed in 15 min on source (rms 8 mJy). Detections: none. Submitted via GitHub issue #96 by @chickin."
 kug1212-211,KUG1212+211,12:14:56.7,+20:53:50.3,183.73625,20.89730556,938.9,True,True,True,Group06,unobserved,,,,0,
 ugc07257,UGC07257,12:15:02.9,+35:57:32.2,183.76208333,35.95894444,942.5,True,True,True,Group06,unobserved,,,,0,
 vcc0137,VCC0137,12:15:08.5,+14:58:18.8,183.78541667,14.97188889,1152.9,False,True,True,,unobserved,,,,0,
-ic3065,IC3065,12:15:12.6,+14:25:58.8,183.8025,14.433,995.0,True,True,True,Group06,unobserved,,,,0,
-ngc4204,NGC4204,12:15:14.4,+20:39:31.6,183.81,20.65877778,870.0,True,True,True,Group06,unobserved,,,,0,
+ic3065,IC3065,12:15:12.6,+14:25:58.8,183.8025,14.433,995.0,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
+ngc4204,NGC4204,12:15:14.4,+20:39:31.6,183.81,20.65877778,870.0,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 ic3066,IC3066,12:15:16.7,+13:28:21.8,183.81958333,13.47272222,384.0,True,True,True,Group06,observed,undetected,EFF,,1,"Observing report for November 21-22, 2026 Effelsberg observations. Time: 21 Nov 15:25 to 22 Nov 09:50 UT. 71 targets, 5 min on source each (WISEAJ122017.4: 15 min). Setup: band centered on 22250 MHz (-1900 to +1795 km/s, LSR, radio definition); spectra of horn 1 (both polarizations) and horn 2 LCP only (RCP hardware issues). rms 14 to 18 mJy per 1 km/s channel (median 15). Weather: dry and clear all night, cold. Notes: elevation drive failure at 18:45 UT, 15 min lost. For parts of the night the spectrometer did not see the noise diode in one channel; the system temperature of those spectra is taken from horn 1 LCP. All data are trusted. Reobservations: WISEAJ122017.4 (a tentative peak at 764 km/s on 20 Nov): not confirmed in 15 min on source (rms 8 mJy). Detections: none. Submitted via GitHub issue #96 by @chickin."
 ngc4206,NGC4206,12:15:16.8,+13:01:26.4,183.82,13.024,703.0,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_04/02_NGC4206.png,1,"Observing report for October 24, 2026 GBT observations. Opacity is decent, low wind, system temperature ~50K Submitted via GitHub issue #44 by @dpesce."
 wiseaj121517-9,WISEAJ121517.9,12:15:18.0,+14:41:40.5,183.825,14.69458333,1150.0,False,True,True,,unobserved,,,,0,
@@ -1520,7 +1520,7 @@ ngc4244,NGC4244,12:17:29.5,+37:48:26.5,184.37291667,37.80736111,244.3,True,True,
 ngc4242,NGC4242,12:17:30.2,+45:37:09.5,184.37583333,45.61930556,515.0,True,True,True,Group16,unobserved,,,,0,
 vcc0239,VCC0239,12:17:30.7,+10:09:32.6,184.37791667,10.15905556,1150.0,False,True,True,,unobserved,,,,0,
 2masxj12173195,2MASXJ12173195,12:17:31.9,+47:59:43.1,184.38291667,47.99530556,687.4,True,True,True,Group16,unobserved,,,,0,
-ic3105,IC3105,12:17:33.8,+12:23:17.2,184.39083333,12.38811111,-154.4,True,True,True,Group06,unobserved,,,,0,
+ic3105,IC3105,12:17:33.8,+12:23:17.2,184.39083333,12.38811111,-154.4,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 ugc07321,UGC07321,12:17:34.0,+22:32:25.3,184.39166667,22.54036111,408.0,True,True,True,Group06,unobserved,,,,0,
 ngc4245,NGC4245,12:17:36.8,+29:36:28.8,184.40333333,29.608,869.0,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_01/19_NGC4245.png,1,"GBT observation, October 19, 2026. Weather was great, wind was low, system temperature ~44K. Manually imported from the observing report PDF supplied by Dom Pesce after the GitHub submission URL exceeded its length limit."
 wiseaj121742-4,WISEAJ121742.4,12:17:42.4,+27:29:04.1,184.42666667,27.48447222,1171.9,False,True,True,,observed,undetected,EFF,,1,"Observing report for session November 18-19, 2026 Effelsberg observations. Session: 18 Nov 16:35 to 19 Nov 06:43 UT. 55 targets, 5 min on source each. Fixed 300 MHz band centered on 22150 MHz, position switching between the two horns. Tsys ~125 K. No detections. Weather: overcast and wet all night (8 to 10 C, humidity 85 to 98%, wind 3 to 7 m/s). Showers around 18:00 and 20:15 UT, rain from 04:15 UT, heavy rain at 06:50 UT. Issues: potential pointing problems for 9 targets. NGC7292, UGC12009, WISEAJ213454.4, WISEAJ213114.9, WISEAJ213219.1: pointing off by 20 arcsec after the block. SDSSJ121651.40, WISEAJ121938.4, KUG1218+310: off by 21 arcsec after rain. ARP250: pointing source 24 deg away, check failed in rain. Flux scale from NGC7027, uncertain by ~15% (3C286 lost in rain). Horn 2 RCP gave no sky signal (possibly faulty cable, investigating). Reobservations: SDSSJ121651.40 (marginal on 17 Nov): feature at 695 to 720 km/s not there in 10 min on source. WISEAJ024326.8, WISEAJ231557.8, WISEAJ031452.8, WISEAJ031403.2, ARP250: re-observed to cover the red side missing on 13 Nov. Submitted via GitHub issue #86 by @chickin."
@@ -1599,7 +1599,7 @@ vcc0502,VCC0502,12:21:48.8,+11:51:06.8,185.45333333,11.85188889,1150.0,False,Tru
 wiseaj122149-0,WISEAJ122149.0,12:21:49.1,+13:35:51.2,185.45458333,13.59755556,1150.0,False,True,True,,unobserved,,,,0,
 vcc0503,VCC0503,12:21:50.2,+08:32:30.4,185.45916667,8.54177778,1116.1,False,True,True,,unobserved,,,,0,
 ugc07425,UGC07425,12:21:53.7,+15:38:45.0,185.47375,15.64583333,840.8,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_04/15_UGC07425.png,1,"Observing report for October 24, 2026 GBT observations. Opacity is decent, low wind, system temperature ~50K Submitted via GitHub issue #44 by @dpesce."
-ic3208,IC3208,12:21:55.6,+11:58:00.6,185.48166667,11.96683333,150.7,True,True,True,Group06,unobserved,,,,0,
+ic3208,IC3208,12:21:55.6,+11:58:00.6,185.48166667,11.96683333,150.7,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 ngc4308,NGC4308,12:21:56.9,+30:04:27.8,185.48708333,30.07438889,636.6,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_07/17_NGC4308.png,1,"Observing report for November 20, 2026 Weather was excellent, low wind, system temperature consistently under 40K Submitted via GitHub issue #91 by @dpesce."
 ugc07424,UGC07424,12:21:57.5,+08:40:30.0,185.48958333,8.675,851.1,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_02/11_UGC07424.png,1,"Observing report for October 20, 2026 GBT observations. Weather is good, low wind, system temperature ~40K Submitted via GitHub issue #40 by @dpesce."
 ugc07428,UGC07428,12:22:02.6,+32:05:45.4,185.51083333,32.09594444,1137.1,False,True,True,,observed,undetected,EFF,,1,"Observing report for November 19-20, 2026 Effelsberg observations. Time: 19 Nov 16:50 to 20 Nov 06:55 UT. 56 targets, 5 min on source each. Setup: band centered on 22175 MHz (-794 to +2806 km/s, LSR, radio definition); horn 1 (both polarizations) and horn 2 LCP only (RCP had hardware problems). rms 23 to 54 mJy per 1 km/s channel (median 27). Weather: overcast and wet all night, with rain for several hours. Notes: in scans taken through rain the spectra show an instrumental bump at 630 to 700 km/s (22183 to 22187 MHz), up to 0.2 Jy and of either sign, in 15 targets. Three targets are marked with potential pointing problems. Reobservations: WISEAJ044251.0, SDSSJ072301.42, SDSSJ072313.46, SDSSJ072320.57, to cover the red side missing on 13 Nov. Detections: none. Submitted via GitHub issue #93 by @chickin."
@@ -1622,7 +1622,7 @@ ngc4301,NGC4301,12:22:27.2,+04:33:58.4,185.61333333,4.56622222,1284.9,False,True
 vcc0558,VCC0558,12:22:31.3,+07:07:08.4,185.63041667,7.119,907.2,True,True,True,Group06,unobserved,,,,0,
 ngc4314,NGC4314,12:22:31.8,+29:53:45.2,185.6325,29.89588889,962.9,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_07/16_NGC4314.png,2,"Observing report for November 20, 2026 Weather was excellent, low wind, system temperature consistently under 40K Submitted via GitHub issue #91 by @dpesce."
 ic3227,IC3227,12:22:35.7,+24:05:06.0,185.64875,24.085,1388.9,False,True,True,,unobserved,,,,0,
-ic3224,IC3224,12:22:36.0,+12:09:28.8,185.65,12.158,5.1,True,True,True,Group06,unobserved,,,,0,
+ic3224,IC3224,12:22:36.0,+12:09:28.8,185.65,12.158,5.1,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 vcc0571,VCC0571,12:22:41.1,+07:57:01.4,185.67125,7.95038889,1101.3,False,True,True,,unobserved,,,,0,
 ngc4316,NGC4316,12:22:42.2,+09:19:57.9,185.67583333,9.33275,1250.1,False,True,True,,unobserved,,,,0,
 ngc4318,NGC4318,12:22:43.3,+08:11:54.0,185.68041667,8.19833333,1203.1,False,True,True,,unobserved,,,,0,
@@ -1646,7 +1646,7 @@ vcc0640,VCC0640,12:23:27.4,+07:48:05.5,185.86416667,7.80152778,1150.0,False,True
 ngc4346,NGC4346,12:23:28.0,+46:59:37.6,185.86666667,46.99377778,831.9,True,True,True,Group16,unobserved,,,,0,
 vcc0641,VCC0641,12:23:28.5,+05:48:59.7,185.86875,5.81658333,916.1,True,True,True,Group06,unobserved,,,,0,
 vcc0643,VCC0643,12:23:29.4,+14:53:21.5,185.8725,14.88930556,1150.0,False,True,True,,unobserved,,,,0,
-ngc4336,NGC4336,12:23:29.8,+19:25:36.5,185.87416667,19.42680556,1043.3,True,True,True,Group06,unobserved,,,,0,
+ngc4336,NGC4336,12:23:29.8,+19:25:36.5,185.87416667,19.42680556,1043.3,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 wiseaj122331-8,WISEAJ122331.8,12:23:31.9,+11:16:15.3,185.88291667,11.27091667,1150.0,False,True,True,,unobserved,,,,0,
 ngc4339,NGC4339,12:23:34.9,+06:04:54.5,185.89541667,6.08180556,1266.0,False,True,True,,unobserved,,,,0,
 ngc4340,NGC4340,12:23:35.3,+16:43:20.4,185.89708333,16.72233333,933.0,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_04/24_NGC4340.png,1,"Observing report for October 24, 2026 GBT observations. Opacity is decent, low wind, system temperature ~50K Submitted via GitHub issue #44 by @dpesce."
@@ -1675,7 +1675,7 @@ ngc4356,NGC4356,12:24:14.4,+08:32:08.3,186.06,8.53563889,1131.8,False,True,True,
 ugca279,UGCA279,12:24:14.5,+04:13:33.3,186.06041667,4.22591667,1178.8,False,True,True,,unobserved,,,,0,
 ugca280,UGCA280,12:24:17.0,+67:26:23.8,186.07083333,67.43994444,1318.0,False,True,True,,unobserved,,,,0,
 ark363,ARK363,12:24:21.8,+13:01:47.1,186.09083333,13.02975,125.0,True,True,True,Group06,unobserved,,,,0,
-ugc07485,UGC07485,12:24:22.1,+21:09:35.7,186.09208333,21.15991667,949.4,True,True,True,Group06,unobserved,,,,0,
+ugc07485,UGC07485,12:24:22.1,+21:09:35.7,186.09208333,21.15991667,949.4,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 ugc07490,UGC07490,12:24:25.1,+70:20:01.6,186.10458333,70.33377778,465.0,True,True,True,Group20,unobserved,,,,0,
 ngc4365,NGC4365,12:24:28.3,+07:19:03.6,186.11791667,7.31766667,1242.9,False,True,True,,unobserved,,,,0,
 wiseaj122431-2,WISEAJ122431.2,12:24:31.3,+06:29:16.5,186.13041667,6.48791667,655.6,True,True,True,Group06,unobserved,,,,0,
@@ -1688,7 +1688,7 @@ wiseaj122445-6,WISEAJ122445.6,12:24:45.7,+13:02:59.8,186.19041667,13.04994444,95
 ngc4366,NGC4366,12:24:47.0,+07:21:10.8,186.19583333,7.353,1272.7,False,True,True,,unobserved,,,,0,
 vcc0748,VCC0748,12:24:47.6,+14:34:34.5,186.19833333,14.57625,1245.0,False,True,True,,unobserved,,,,0,
 vcc0747,VCC0747,12:24:47.8,+08:59:29.3,186.19916667,8.99147222,954.5,True,True,True,Group06,unobserved,,,,0,
-ic3292,IC3292,12:24:48.4,+18:11:42.5,186.20166667,18.19513889,691.9,True,True,True,Group06,unobserved,,,,0,
+ic3292,IC3292,12:24:48.4,+18:11:42.5,186.20166667,18.19513889,691.9,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 vcc0750,VCC0750,12:24:49.6,+06:45:34.3,186.20666667,6.75952778,1058.9,True,True,True,Group06,unobserved,,,,0,
 wiseaj122451-0,WISEAJ122451.0,12:24:51.0,+07:53:54.8,186.2125,7.89855556,797.0,True,True,True,Group06,unobserved,,,,0,
 lsbvcc191,LSBVCC191,12:24:51.2,+15:23:39.4,186.21333333,15.39427778,1150.0,False,True,True,,unobserved,,,,0,
@@ -1721,10 +1721,10 @@ wiseaj122528-9,WISEAJ122528.9,12:25:29.0,+09:36:21.2,186.37083333,9.60588889,115
 vcca031,VCCA031,12:25:31.5,+11:09:30.2,186.38125,11.15838889,885.0,True,True,True,Group06,unobserved,,,,0,
 vcca086,VCCA086,12:25:32.8,+11:09:12.4,186.38666667,11.15344444,900.0,True,True,True,Group06,unobserved,,,,0,
 ic3311,IC3311,12:25:33.1,+12:15:38.1,186.38791667,12.26058333,-137.0,True,True,True,Group06,unobserved,,,,0,
-messier087dw27,MESSIER087DW27,12:25:33.5,+13:13:37.4,186.38958333,13.22705556,-355.8,True,True,True,Group06,unobserved,,,,0,
+messier087dw27,MESSIER087DW27,12:25:33.5,+13:13:37.4,186.38958333,13.22705556,-355.8,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 ngc4389,NGC4389,12:25:35.2,+45:41:04.6,186.39666667,45.68461111,718.0,True,True,True,Group16,unobserved,,,,0,
 lsbcf644-04,LSBCF644-04,12:25:36.0,+15:50:51.5,186.4,15.84763889,1071.0,True,True,True,Group06,unobserved,,,,0,
-ic3313,IC3313,12:25:36.4,+15:49:47.6,186.40166667,15.82988889,1073.3,True,True,True,Group06,unobserved,,,,0,
+ic3313,IC3313,12:25:36.4,+15:49:47.6,186.40166667,15.82988889,1073.3,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 vcc0814,VCC0814,12:25:36.7,+12:50:59.0,186.40291667,12.84972222,1172.0,False,True,True,,unobserved,,,,0,
 vcc0815,VCC0815,12:25:37.2,+13:08:37.4,186.405,13.14372222,-743.8,True,True,True,Group06,unobserved,,,,0,
 sdssj122537-41,SDSSJ122537.41,12:25:37.4,+17:50:36.8,186.40583333,17.84355556,1150.0,False,True,True,,unobserved,,,,0,
@@ -1746,7 +1746,7 @@ ngc4390,NGC4390,12:25:50.7,+10:27:32.2,186.46125,10.45894444,1101.1,False,True,T
 vcca032,VCCA032,12:25:51.3,+07:47:15.4,186.46375,7.78761111,686.8,True,True,True,Group06,unobserved,,,,0,
 ngc4393,NGC4393,12:25:51.4,+27:33:44.0,186.46416667,27.56222222,751.0,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_07/21_NGC4393.png,1,"Observing report for November 20, 2026 Weather was excellent, low wind, system temperature consistently under 40K Submitted via GitHub issue #91 by @dpesce."
 ic3322,IC3322,12:25:54.1,+07:33:18.5,186.47541667,7.55513889,1183.0,False,True,True,,unobserved,,,,0,
-ngc4394,NGC4394,12:25:55.6,+18:12:50.1,186.48166667,18.21391667,921.9,True,True,True,Group06,unobserved,,,,0,
+ngc4394,NGC4394,12:25:55.6,+18:12:50.1,186.48166667,18.21391667,921.9,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 vcc0854,VCC0854,12:25:55.7,+12:46:11.1,186.48208333,12.76975,688.0,True,True,True,Group06,unobserved,,,,0,
 vcc0855,VCC0855,12:25:56.1,+07:14:05.0,186.48375,7.23472222,938.7,True,True,True,Group06,unobserved,,,,0,
 sdssj122556-47,SDSSJ122556.47,12:25:56.5,+11:10:29.9,186.48541667,11.17497222,1150.0,False,True,True,,unobserved,,,,0,
@@ -1761,7 +1761,7 @@ ic3331,IC3331,12:26:05.4,+11:48:44.2,186.5225,11.81227778,1233.5,False,True,True
 wiseaj122606-0,WISEAJ122606.0,12:26:06.0,+31:51:34.7,186.525,31.85963889,813.1,True,True,True,Group06,unobserved,,,,0,
 vcc0872,VCC0872,12:26:06.7,+12:51:39.4,186.52791667,12.86094444,1316.1,False,True,True,,unobserved,,,,0,
 ugc07534,UGC07534,12:26:08.2,+58:19:21.7,186.53416667,58.32269444,721.9,True,True,True,Group16,unobserved,,,,0,
-messier086,MESSIER086,12:26:11.8,+12:56:46.3,186.54916667,12.94619444,-223.9,True,True,True,Group06,unobserved,,,,0,
+messier086,MESSIER086,12:26:11.8,+12:56:46.3,186.54916667,12.94619444,-223.9,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 vcc0884,VCC0884,12:26:15.3,+13:08:35.5,186.56375,13.14319444,1172.0,False,True,True,,unobserved,,,,0,
 vcc0893,VCC0893,12:26:21.6,+07:46:40.1,186.59,7.77780556,1150.0,False,True,True,,unobserved,,,,0,
 vcc0897,VCC0897,12:26:22.0,+13:45:25.6,186.59166667,13.75711111,1150.0,False,True,True,,unobserved,,,,0,
@@ -1797,7 +1797,7 @@ vcc0962,VCC0962,12:26:59.2,+12:30:21.9,186.74666667,12.50608333,1150.0,False,Tru
 ic3363,IC3363,12:27:03.1,+12:33:39.0,186.76291667,12.56083333,830.4,True,True,True,Group06,unobserved,,,,0,
 sdssj122703-34,SDSSJ122703.34,12:27:03.3,+13:17:23.5,186.76375,13.28986111,1172.0,False,True,True,,unobserved,,,,0,
 vcc0967,VCC0967,12:27:03.8,+12:51:58.7,186.76583333,12.86630556,1135.8,False,True,True,,unobserved,,,,0,
-ugc07559,UGC07559,12:27:05.2,+37:08:33.6,186.77166667,37.14266667,219.4,True,True,True,Group06,unobserved,,,,0,
+ugc07559,UGC07559,12:27:05.2,+37:08:33.6,186.77166667,37.14266667,219.4,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 vcc0968,VCC0968,12:27:06.0,+13:19:24.8,186.775,13.32355556,1172.0,False,True,True,,unobserved,,,,0,
 ngc4423,NGC4423,12:27:08.9,+05:52:47.5,186.78708333,5.87986111,1121.9,False,True,True,,unobserved,,,,0,
 ugc07557,UGC07557,12:27:11.1,+07:15:47.9,186.79625,7.26330556,932.1,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_01/42_UGC07557.png,1,"GBT observation, October 19, 2026. Weather was great, wind was low, system temperature ~44K. Manually imported from the observing report PDF supplied by Dom Pesce after the GitHub submission URL exceeded its length limit."
@@ -1808,7 +1808,7 @@ wiseaj122712-7,WISEAJ122712.7,12:27:12.8,+07:38:20.5,186.80333333,7.63902778,116
 wiseaj122715-4,WISEAJ122715.4,12:27:15.5,+08:11:48.6,186.81458333,8.19683333,1150.0,False,True,True,,unobserved,,,,0,
 lsbvcc416,LSBVCC416,12:27:15.6,+13:24:45.5,186.815,13.41263889,1172.0,False,True,True,,unobserved,,,,0,
 galexmscj12272,GALEXMSCJ12272,12:27:20.3,+11:41:43.9,186.83458333,11.69552778,1150.0,False,True,True,,unobserved,,,,0,
-ic3368,IC3368,12:27:20.4,+16:25:42.5,186.835,16.42847222,782.9,True,True,True,Group06,unobserved,,,,0,
+ic3368,IC3368,12:27:20.4,+16:25:42.5,186.835,16.42847222,782.9,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 wiseaj122720-9,WISEAJ122720.9,12:27:20.9,+12:34:29.3,186.83708333,12.57480556,1172.0,False,True,True,,unobserved,,,,0,
 ic3371,IC3371,12:27:22.3,+10:52:00.9,186.84291667,10.86691667,924.0,True,True,True,Group06,unobserved,,,,0,
 wiseaj122722-8,WISEAJ122722.8,12:27:22.9,+12:32:59.2,186.84541667,12.54977778,1161.0,False,True,True,,unobserved,,,,0,
@@ -1864,9 +1864,9 @@ vcc1095,VCC1095,12:28:20.7,+08:00:42.0,187.08625,8.01166667,1114.2,False,True,Tr
 wiseaj122825-8,WISEAJ122825.8,12:28:25.9,+11:14:24.9,187.10791667,11.24025,261.6,True,True,True,Group06,unobserved,,,,0,
 vcc1102,VCC1102,12:28:27.2,+06:56:45.0,187.11333333,6.94583333,879.9,True,True,True,Group06,unobserved,,,,0,
 wiseaj122828-0,WISEAJ122828.0,12:28:28.1,+11:38:58.8,187.11708333,11.64966667,1019.0,True,True,True,Group06,unobserved,,,,0,
-ugc07599,UGC07599,12:28:28.5,+37:14:01.8,187.11875,37.23383333,277.9,True,True,True,Group06,unobserved,,,,0,
+ugc07599,UGC07599,12:28:28.5,+37:14:01.8,187.11875,37.23383333,277.9,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 ugc07596,UGC07596,12:28:33.9,+08:38:22.6,187.14125,8.63961111,560.0,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_01/53_UGC07596.png,1,"GBT observation, October 19, 2026. Weather was great, wind was low, system temperature ~44K. Manually imported from the observing report PDF supplied by Dom Pesce after the GitHub submission URL exceeded its length limit."
-ugc07605,UGC07605,12:28:38.7,+35:43:02.9,187.16125,35.71747222,310.3,True,True,True,Group06,unobserved,,,,0,
+ugc07605,UGC07605,12:28:38.7,+35:43:02.9,187.16125,35.71747222,310.3,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 ngc4451,NGC4451,12:28:40.5,+09:15:32.6,187.16875,9.25905556,858.9,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_02/05_NGC4451.png,1,"Observing report for October 20, 2026 GBT observations. Weather is good, low wind, system temperature ~40K Submitted via GitHub issue #40 by @dpesce."
 ngc4472dw05,NGC4472DW05,12:28:41.5,+07:48:15.2,187.17291667,7.80422222,847.0,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_01/46_NGC4472DW05.png,1,"GBT observation, October 19, 2026. Weather was great, wind was low, system temperature ~44K. Manually imported from the observing report PDF supplied by Dom Pesce after the GitHub submission URL exceeded its length limit."
 ic3393,IC3393,12:28:41.7,+12:54:57.2,187.17375,12.91588889,465.0,True,True,True,Group06,unobserved,,,,0,
@@ -1947,7 +1947,7 @@ ngc4479,NGC4479,12:30:18.4,+13:34:39.5,187.57666667,13.57763889,847.5,True,True,
 vcc1287,VCC1287,12:30:24.6,+13:58:53.7,187.6025,13.98158333,1071.0,True,True,True,Group06,unobserved,,,,0,
 vcc1289,VCC1289,12:30:24.7,+13:19:56.4,187.60291667,13.33233333,1150.0,False,True,True,,unobserved,,,,0,
 sdssj123028-26,SDSSJ123028.26,12:30:28.3,+12:58:55.0,187.61791667,12.98194444,1150.0,False,True,True,,unobserved,,,,0,
-ic3436,IC3436,12:30:29.9,+19:40:23.0,187.62458333,19.67305556,864.8,True,True,True,Group06,unobserved,,,,0,
+ic3436,IC3436,12:30:29.9,+19:40:23.0,187.62458333,19.67305556,864.8,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 ngc4485,NGC4485,12:30:31.0,+41:42:01.4,187.62916667,41.70038889,417.7,True,True,True,Group16,unobserved,,,,0,
 wiseaj123032-0,WISEAJ123032.0,12:30:32.0,+12:23:07.5,187.63333333,12.38541667,1172.0,False,True,True,,unobserved,,,,0,
 vcc1295,VCC1295,12:30:32.3,+10:15:39.2,187.63458333,10.26088889,1101.1,False,True,True,,unobserved,,,,0,
@@ -2003,7 +2003,7 @@ ic3465,IC3465,12:32:12.3,+12:03:41.3,188.05125,12.06147222,984.6,True,True,True,
 ic3468,IC3468,12:32:14.3,+10:15:05.4,188.05958333,10.2515,1300.0,False,True,True,,unobserved,,,,0,
 ngc4504,NGC4504,12:32:17.4,-07:33:48.9,188.0725,-7.56358333,998.0,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_02/25_NGC4504.png,1,"Observing report for October 20, 2026 GBT observations. Weather is good, low wind, system temperature ~40K Submitted via GitHub issue #40 by @dpesce."
 galexmscj12321,GALEXMSCJ12321,12:32:17.6,+16:16:10.0,188.07333333,16.26944444,1150.0,False,True,True,,unobserved,,,,0,
-ic3473,IC3473,12:32:19.1,+18:14:41.1,188.07958333,18.24475,832.1,True,True,True,Group06,unobserved,,,,0,
+ic3473,IC3473,12:32:19.1,+18:14:41.1,188.07958333,18.24475,832.1,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 vcc1426,VCC1426,12:32:23.5,+11:53:35.8,188.09791667,11.89327778,832.5,True,True,True,Group06,unobserved,,,,0,
 ugc07690,UGC07690,12:32:26.9,+42:42:14.8,188.11208333,42.70411111,538.1,True,True,True,Group16,unobserved,,,,0,
 ugc07688,UGC07688,12:32:32.4,+08:02:42.6,188.135,8.04516667,423.9,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_02/43_UGC07688.png,1,"Observing report for October 20, 2026 GBT observations. Weather is good, low wind, system temperature ~40K Submitted via GitHub issue #40 by @dpesce."
@@ -2020,7 +2020,7 @@ vcc1451,VCC1451,12:32:42.7,+15:54:35.4,188.17791667,15.90983333,1193.8,False,Tru
 vpc0882,VPC0882,12:32:42.8,+15:02:09.8,188.17833333,15.03605556,1299.0,False,True,True,,unobserved,,,,0,
 vcc1452,VCC1452,12:32:43.0,+14:21:04.1,188.17916667,14.35113889,1150.0,False,True,True,,unobserved,,,,0,
 ngc4517,NGC4517,12:32:45.6,+00:06:55.1,188.19,0.11530556,1126.0,False,True,True,,unobserved,,,,0,
-ugc07699,UGC07699,12:32:48.1,+37:37:18.9,188.20041667,37.62191667,495.6,True,True,True,Group06,unobserved,,,,0,
+ugc07699,UGC07699,12:32:48.1,+37:37:18.9,188.20041667,37.62191667,495.6,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 lsbvcc026,LSBVCC026,12:32:50.3,+13:29:49.7,188.20958333,13.49713889,1150.0,False,True,True,,unobserved,,,,0,
 ugc07698,UGC07698,12:32:54.4,+31:32:28.5,188.22666667,31.54125,331.0,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_07/27_UGC07698.png,1,"Observing report for November 20, 2026 Weather was excellent, low wind, system temperature consistently under 40K Submitted via GitHub issue #91 by @dpesce."
 vcc1466,VCC1466,12:32:55.3,+12:38:06.5,188.23041667,12.63513889,1150.0,False,True,True,,unobserved,,,,0,
@@ -2061,11 +2061,11 @@ ngc4525,NGC4525,12:33:51.2,+30:16:39.2,188.46333333,30.27755556,1176.1,False,Tru
 mcg-07-26-024,MCG+07-26-024,12:33:52.8,+39:37:34.3,188.47,39.62619444,648.0,True,True,True,Group16,unobserved,,,,0,
 ugca287,UGCA287,12:33:55.2,-10:40:47.6,188.48,-10.67988889,1052.0,True,True,True,Group06,unobserved,,,,0,
 ugc07715,UGC07715,12:33:55.7,+03:32:46.2,188.48208333,3.54616667,1145.7,False,True,True,,unobserved,,,,0,
-ugc07719,UGC07719,12:34:00.5,+39:01:09.1,188.50208333,39.01919444,679.0,True,True,True,Group16,unobserved,,,,0,
+ugc07719,UGC07719,12:34:00.5,+39:01:09.1,188.50208333,39.01919444,679.0,True,True,True,Group16,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 galexmscj12340,GALEXMSCJ12340,12:34:01.4,+12:43:12.6,188.50583333,12.72016667,1150.0,False,True,True,,unobserved,,,,0,
 vcc1533,VCC1533,12:34:01.5,+05:57:11.5,188.50625,5.95319444,648.0,True,True,True,Group06,unobserved,,,,0,
 ngc4526,NGC4526,12:34:03.0,+07:41:56.9,188.5125,7.69913889,617.0,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_02/44_NGC4526.png,1,"Observing report for October 20, 2026 GBT observations. Weather is good, low wind, system temperature ~40K Submitted via GitHub issue #40 by @dpesce."
-ngc4534,NGC4534,12:34:05.4,+35:31:06.0,188.5225,35.51833333,801.9,True,True,True,Group06,unobserved,,,,0,
+ngc4534,NGC4534,12:34:05.4,+35:31:06.0,188.5225,35.51833333,801.9,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 ngc4528,NGC4528,12:34:06.1,+11:19:16.5,188.52541667,11.32125,1378.1,False,True,True,,unobserved,,,,0,
 ic3510,IC3510,12:34:14.8,+11:04:17.5,188.56166667,11.07152778,1389.2,False,True,True,,unobserved,,,,0,
 vcc1560,VCC1560,12:34:23.0,+10:57:48.1,188.59583333,10.96336111,1150.0,False,True,True,,unobserved,,,,0,
@@ -2117,11 +2117,11 @@ wiseaj123559-0,WISEAJ123559.0,12:35:59.1,+17:45:38.3,188.99625,17.76063889,1351.
 vcc1649,VCC1649,12:36:02.9,+07:12:01.4,189.01208333,7.20038889,1097.2,True,True,True,Group06,unobserved,,,,0,
 sdssj123607-69,SDSSJ123607.69,12:36:07.7,-00:59:17.5,189.03208333,-0.98819444,959.3,True,True,True,Group06,unobserved,,,,0,
 vcc1658,VCC1658,12:36:17.8,+13:34:32.3,189.07416667,13.57563889,857.4,True,True,True,Group06,unobserved,,,,0,
-ugc07774,UGC07774,12:36:22.7,+40:00:18.7,189.09458333,40.00519444,521.9,True,True,True,Group16,unobserved,,,,0,
+ugc07774,UGC07774,12:36:22.7,+40:00:18.7,189.09458333,40.00519444,521.9,True,True,True,Group16,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 vcc1662,VCC1662,12:36:25.4,+13:29:28.2,189.10583333,13.49116667,1150.0,False,True,True,,unobserved,,,,0,
 ngc4564,NGC4564,12:36:27.0,+11:26:21.3,189.1125,11.43925,1141.9,False,True,True,,unobserved,,,,0,
 vcc1663,VCC1663,12:36:27.2,+11:53:17.1,189.11333333,11.88808333,1150.0,False,True,True,,unobserved,,,,0,
-ic3580,IC3580,12:36:29.2,+18:18:01.7,189.12166667,18.30047222,892.9,True,True,True,Group06,unobserved,,,,0,
+ic3580,IC3580,12:36:29.2,+18:18:01.7,189.12166667,18.30047222,892.9,True,True,True,Group06,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 vcc1668,VCC1668,12:36:30.1,+13:32:33.6,189.12541667,13.54266667,1068.0,True,True,True,Group06,unobserved,,,,0,
 vcc1669,VCC1669,12:36:30.6,+13:38:17.8,189.1275,13.63827778,752.8,True,True,True,Group06,unobserved,,,,0,
 wiseaj123631-5,WISEAJ123631.5,12:36:31.5,+13:14:09.9,189.13125,13.23608333,1150.0,False,True,True,,unobserved,,,,0,
@@ -2204,14 +2204,14 @@ wiseaj124112-3,WISEAJ124112.3,12:41:12.3,-02:15:02.7,190.30125,-2.25075,1079.3,T
 ic3653,IC3653,12:41:15.7,+11:23:14.1,190.31541667,11.38725,557.2,True,True,True,Group06,unobserved,,,,0,
 wiseaj124129-1,WISEAJ124129.1,12:41:29.2,-00:43:11.4,190.37166667,-0.71983333,1175.0,False,True,True,,unobserved,,,,0,
 vcc1881,VCC1881,12:41:29.5,+10:45:47.1,190.37291667,10.76308333,269.9,True,True,True,Group06,unobserved,,,,0,
-ngc4618,NGC4618,12:41:32.8,+41:09:03.6,190.38666667,41.151,544.1,True,True,True,Group16,unobserved,,,,0,
+ngc4618,NGC4618,12:41:32.8,+41:09:03.6,190.38666667,41.151,544.1,True,True,True,Group16,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 vcc1885,VCC1885,12:41:38.5,+15:49:12.8,190.41041667,15.82022222,1007.8,True,True,True,Group06,unobserved,,,,0,
 ic3663,IC3663,12:41:39.4,+12:14:50.9,190.41416667,12.24747222,927.1,True,True,True,Group06,unobserved,,,,0,
 vcc1887,VCC1887,12:41:45.2,+04:00:23.6,190.43833333,4.00655556,794.1,True,True,True,Group06,unobserved,,,,0,
 ic3665,IC3665,12:41:46.7,+11:29:17.8,190.44458333,11.48827778,1191.3,False,True,True,,unobserved,,,,0,
 vcc1891,VCC1891,12:41:49.0,+11:11:29.3,190.45416667,11.19147222,1048.5,True,True,True,Group06,unobserved,,,,0,
 ugc07854,UGC07854,12:41:52.1,+09:24:12.3,190.46708333,9.40341667,970.1,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_03/04_UGC07854.png,1,"Observing report for October 21, 2026 GBT observations. Weather is good, low-medium wind, system temperature ~40K NGC 4258 test scan for this observation is known to suffer from imperfect pointing, which costs about a factor ~2 in flux density for that scan; pointing was re-done afterwards and should be better for the survey targets Submitted via GitHub issue #42 by @dpesce."
-ngc4625,NGC4625,12:41:52.7,+41:16:26.4,190.46958333,41.274,620.9,True,True,True,Group16,unobserved,,,,0,
+ngc4625,NGC4625,12:41:52.7,+41:16:26.4,190.46958333,41.274,620.9,True,True,True,Group16,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 ugc07857,UGC07857,12:41:54.3,+13:46:22.4,190.47625,13.77288889,95.4,True,True,True,Group06,observed,undetected,GBT,/ANCH0R/spectra/GBT/AGBT26B_076_03/15_UGC07857.png,1,"Observing report for October 21, 2026 GBT observations. Weather is good, low-medium wind, system temperature ~40K NGC 4258 test scan for this observation is known to suffer from imperfect pointing, which costs about a factor ~2 in flux density for that scan; pointing was re-done afterwards and should be better for the survey targets Submitted via GitHub issue #42 by @dpesce."
 vcc1898,VCC1898,12:41:57.1,+03:49:09.4,190.48791667,3.81927778,881.0,True,True,True,Group06,unobserved,,,,0,
 ngc4620,NGC4620,12:41:59.4,+12:56:34.3,190.4975,12.94286111,1125.0,False,True,True,,unobserved,,,,0,
@@ -2221,7 +2221,7 @@ vcc1906,VCC1906,12:42:02.7,+15:38:11.3,190.51125,15.63647222,378.1,True,True,Tru
 vcc1909,VCC1909,12:42:07.4,+11:49:41.9,190.53083333,11.82830556,93.2,True,True,True,Group06,unobserved,,,,0,
 ic0809,IC0809,12:42:08.7,+11:45:15.5,190.53625,11.75430556,195.8,True,True,True,Group06,unobserved,,,,0,
 vcc1914,VCC1914,12:42:11.4,+14:49:02.1,190.5475,14.81725,1150.0,False,True,True,,unobserved,,,,0,
-ic3687,IC3687,12:42:15.1,+38:30:06.6,190.56291667,38.50183333,354.1,True,True,True,Group16,unobserved,,,,0,
+ic3687,IC3687,12:42:15.1,+38:30:06.6,190.56291667,38.50183333,354.1,True,True,True,Group16,observed,undetected,GBT,,1,"Observing report for second half of December 3, 2026 GBT observations Good observing conditions, low wind, system temperature typically a bit under ~50K Submitted via GitHub issue #100 by @dpesce."
 wiseaj124217-5,WISEAJ124217.5,12:42:17.6,+10:01:48.9,190.57333333,10.03025,1150.0,False,True,True,,unobserved,,,,0,
 vcc1917,VCC1917,12:42:17.9,+03:28:08.1,190.57458333,3.46891667,730.6,True,True,True,Group06,unobserved,,,,0,
 vcc1918,VCC1918,12:42:18.6,+05:44:21.6,190.5775,5.73933333,965.7,True,True,True,Group06,unobserved,,,,0,
