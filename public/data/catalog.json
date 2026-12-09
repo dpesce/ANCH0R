@@ -9533,6 +9533,20 @@
       "status": "observed",
       "target_id": "ugc07639",
       "telescope": "GBT"
+    },
+    {
+      "data_quality": "trusted",
+      "detection_status": "undetected",
+      "end_utc": "",
+      "notes": "Part of Effelsberg observing session on 2026-11-19. Accidentaly missed to report it in original batch. Submitted via GitHub issue #107 by @chickin.",
+      "observation_id": "ISSUE-107-001",
+      "observer": "chickin",
+      "rms_mjy_per_1_km_s": "",
+      "spectrum_url": "",
+      "start_utc": "",
+      "status": "observed",
+      "target_id": "wiseaj043945-8",
+      "telescope": "EFF"
     }
   ],
   "project": {
@@ -9543,8 +9557,8 @@
   "stats": {
     "detection_status_counts": {
       "detected": 1,
-      "not_assessed": 2345,
-      "undetected": 649
+      "not_assessed": 2344,
+      "undetected": 650
     },
     "eligibility_overlap_counts": {
       "EFF+GBT+SRT": 1681,
@@ -9557,7 +9571,7 @@
       "GBT": 1780,
       "SRT": 2995
     },
-    "observations": 681,
+    "observations": 682,
     "raw_sources": {
       "EFF": {
         "path": "data/raw/source_list_Effelsberg.txt",
@@ -9576,8 +9590,8 @@
       }
     },
     "status_counts": {
-      "observed": 650,
-      "unobserved": 2345
+      "observed": 651,
+      "unobserved": 2344
     },
     "total_targets": 2995
   },
@@ -21701,11 +21715,11 @@
       "velocity_km_s": 869.7
     },
     {
-      "assigned_telescope": "",
+      "assigned_telescope": "EFF",
       "coordinate_system": "Equatorial",
       "dec_deg": 24.86861111,
       "dec_dms": "+24:52:07.0",
-      "detection_status": "",
+      "detection_status": "undetected",
       "eligible_eff": true,
       "eligible_gbt": false,
       "eligible_srt": true,
@@ -21715,8 +21729,8 @@
       ],
       "epoch": "J2000",
       "gbt_group": "",
-      "notes": "",
-      "observations_count": 0,
+      "notes": "Part of Effelsberg observing session on 2026-11-19. Accidentaly missed to report it in original batch. Submitted via GitHub issue #107 by @chickin.",
+      "observations_count": 1,
       "ra_deg": 69.94083333,
       "ra_hms": "04:39:45.8",
       "ra_hours": 4.6627222222,
@@ -21726,7 +21740,7 @@
       },
       "source_name": "WISEAJ043945.8",
       "spectrum_url": "",
-      "status": "unobserved",
+      "status": "observed",
       "target_id": "wiseaj043945-8",
       "velocity_convention": "Optical",
       "velocity_frame": "Heliocentric",
